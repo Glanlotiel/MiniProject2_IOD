@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
@@ -22,7 +21,7 @@ function App() {
         </Routes>
       </BrowserRouter>
 
-      <footer className="footer text-center">
+      <footer className="footer text-center m-2">
         <p> Made by Thomas C. Long with React and Bootstrap </p>
       </footer>
     </>
